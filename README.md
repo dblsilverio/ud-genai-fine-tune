@@ -1,13 +1,17 @@
-# Lightweight Fine-Tuning Project
+# Udacity - GenAI Nanodegree
+
+## Generative AI Fundamentals
+
+## Lightweight Fine-Tuning Project
 
 Parameter-efficient fine-tuning (PEFT) using LoRA on GPT-2 for sentiment classification.
 
-## Requirements
+### Requirements
 
 - Python 3.10+
 - uv
 
-## Setup
+### Setup
 
 ```bash
 # Install uv if not installed
@@ -21,18 +25,18 @@ source .venv/bin/activate  # Linux/macOS
 uv pip install torch "transformers<4.46" datasets peft numpy jupyter
 ```
 
-## Run
+### Run
 
 ```bash
 jupyter notebook LightweightFineTuning.ipynb
 ```
 
-## Project Structure
+### Project Structure
 
 - `LightweightFineTuning.ipynb` - Main notebook with PEFT implementation
 - `/tmp/peft_model/` - Saved fine-tuned model weights (created after training)
 
-## References
+### References
 
 - [PEFT Documentation](https://huggingface.co/docs/peft/index)
 - [LoRA Conceptual Guide](https://huggingface.co/docs/peft/main/en/conceptual_guides/lora)
